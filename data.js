@@ -32,7 +32,7 @@ const levels = [
   { name: "4ucked Up", victors: ["FuzzearZ"] },
   { name: "NEKOTINE", victors: ["FuzzearZ"] },
   { name: "Cupid", victors: ["FuzzearZ"] },
-  { name: "Convulsing Light", victors: ["阿茲"] },
+  { name: "Convulsing Light", victors: ["阿茲", "鬆餅會爆炸"] },
   { name: "Shukufuku", victors: ["阿茲", "FuzzearZ"] },
   { name: "Steel Terrors", victors: ["Yuii", "Aren", "FuzzearZ"] },
   { name: "cloudscape", victors: ["阿茲"] },

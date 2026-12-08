@@ -28,6 +28,7 @@ const levels = [
   { name: "Audio Extraction", victors: ["Yuii"] },
   { name: "Sky Conflux", victors: ["Yuii"] },
   { name: "Daydream", victors: ["阿茲"] },
+  { name: "Brain Power", victors: ["ジユ"] },
   { name: "1330X", victors: ["Yuii"] },
   { name: "4ucked Up", victors: ["FuzzearZ"] },
   { name: "NEKOTINE", victors: ["FuzzearZ"] },

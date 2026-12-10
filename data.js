@@ -16,6 +16,7 @@ const levels = [
   { name: "Auditory Breaker", victors: ["阿茲"] },
   { name: "Worse Trip", victors: ["阿茲", "鬆餅會爆炸"] },
   { name: "Athanatos", victors: ["FuzzearZ"] },
+  { name: "The Hell Origin", victors: ["Mazj"] },
   { name: "Blade of Justice", victors: ["阿茲", "FuzzearZ"] },
   { name: "moment", victors: ["阿茲", "FuzzearZ"] },
   { name: "gravity", victors: ["阿茲"] },

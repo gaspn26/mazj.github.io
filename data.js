@@ -45,6 +45,7 @@ const levels = [
   { name: "Cybersonic", victors: ["Yuii"] },
   { name: "doradura", victors: ["阿茲"] },
   { name: "Crowd Control", victors: ["ジユ"] },
+  { name: "Voided", victors: ["鬆餅會爆炸"] },
   { name: "Allegiance", victors: ["Yuii", "Shizu"] },
   { name: "HyperSonic", victors: ["Yuii", "Shizu"] },
   { name: "PixelSonic", victors: ["Yuii"] },

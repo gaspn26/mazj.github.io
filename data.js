@@ -11,6 +11,7 @@ const levels = [
   { name: "Devil Vortex", victors: ["Yuii"] },
   { name: "Killbot", victors: ["FuzzearZ"] },
   { name: "Delta Interface", victors: ["Yuii"] },
+  { name: "Astral Divinity", victors: ["Yuii"] },
   { name: "cloud", victors: ["阿茲"] },
   { name: "The Hell Zone", victors: ["Mazj"] },
   { name: "Auditory Breaker", victors: ["阿茲"] },

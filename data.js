@@ -20,7 +20,7 @@ const levels = [
   { name: "The Hell Origin", victors: ["Mazj"] },
   { name: "Blade of Justice", victors: ["阿茲", "FuzzearZ"] },
   { name: "moment", victors: ["阿茲", "FuzzearZ"] },
-  { name: "gravity", victors: ["阿茲"] },
+  { name: "gravity", victors: ["阿茲", "Shizu"] },
   { name: "Bloodbath", victors: ["FuzzearZ", "阿茲", "Lucas70707", "Yuii", "Benson", "Shizu"] },
   { name: "Idols", victors: ["Yuii"] },
   { name: "ECSTASY (Filqh)", victors: ["阿茲"] },
